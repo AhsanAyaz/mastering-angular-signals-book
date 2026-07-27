@@ -1,12 +1,16 @@
 ![Modern Angular - Mastering Angular Signals](public/images/modern-angular-signals.jpg)
 
-Get the book: **[Leanpub at the launch price](https://leanpub.com/mastering-angular-signals/c/V22LAUNCH?utm_source=github&utm_medium=readme&utm_campaign=v22-launch)** (DRM-free PDF + EPUB, the discount is applied automatically) - also in **[paperback on Amazon](https://www.amazon.com/dp/B0FF9LSHJN/)**.
-
 # Modern Angular - Mastering Angular Signals: Code Examples
 
 This repository contains the source code examples for the book "Modern Angular - Mastering Angular Signals". Each chapter's code is organized into its own application within this Nx workspace.
 
-Find the book at: [https://codewithahsan.dev/books](https://codewithahsan.dev/books)
+## Get the book
+
+<a href="https://leanpub.com/mastering-angular-signals/c/V22LAUNCH?utm_source=github&utm_medium=readme&utm_campaign=v22-launch"><img src="public/images/leanpub-coupon-qr.png" alt="QR code linking to Mastering Angular Signals on Leanpub at the launch price" width="150" height="150" align="right" /></a>
+
+- **[Get it on Leanpub at the launch price](https://leanpub.com/mastering-angular-signals/c/V22LAUNCH?utm_source=github&utm_medium=readme&utm_campaign=v22-launch)** - DRM-free PDF and EPUB, price applied automatically, no code to enter. Scan the QR to open it on your phone.
+- Also in **[paperback on Amazon](https://www.amazon.com/dp/B0FF9LSHJN/)**.
+- More about the book: [codewithahsan.dev/books](https://codewithahsan.dev/books)
 
 ## Prerequisites
 

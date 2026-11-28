@@ -20,7 +20,11 @@
         "libs/common-pages/src/index.ts"
       ],
       "@modern-angular-signals-book/ui-lib": ["libs/ui-lib/src/index.ts"]
-    }
+    },
+    "strict": false,
+    "noUncheckedSideEffectImports": false,
+    "types": ["*"],
+    "esModuleInterop": false
   },
   "exclude": ["node_modules", "tmp"]
 }

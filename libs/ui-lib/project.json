@@ -5,10 +5,16 @@
   "prefix": "lib",
   "projectType": "library",
   "tags": [],
+  "generators": {
+    "@nx/angular:component": {
+      "style": "scss"
+    }
+  },
   "targets": {
     "build": {
       "executor": "@nx/angular:ng-packagr-lite",
       "outputs": ["{workspaceRoot}/dist/{projectRoot}"],
+      "defaultConfiguration": "production",
       "options": {
         "project": "libs/ui-lib/ng-package.json"
       },
@@ -19,23 +25,27 @@
         "development": {
           "tsConfig": "libs/ui-lib/tsconfig.lib.json"
         }
-      },
-      "defaultConfiguration": "production"
+      }
     },
     "test": {
-      "executor": "@nx/vite:test",
-      "outputs": ["{options.reportsDirectory}"],
+      "outputs": [
+        "{projectRoot}/{options.coverage.reportsDirectory}",
+        "{workspaceRoot}/coverage/libs/ui-lib"
+      ],
       "options": {
-        "reportsDirectory": "../../coverage/libs/ui-lib"
+        "coverage.reportsDirectory": "../../coverage/libs/ui-lib"
       }
     },
     "lint": {
-      "executor": "@nx/eslint:lint"
-    }
-  },
-  "generators": {
-    "@nx/angular:component": {
-      "style": "scss"
+      "inputs": [
+        "default",
+        "{workspaceRoot}/.eslintrc.json",
+        "{workspaceRoot}/.eslintignore",
+        "{workspaceRoot}/eslint.config.cjs",
+        {
+          "externalDependencies": ["eslint"]
+        }
+      ]
     }
   }
 }
